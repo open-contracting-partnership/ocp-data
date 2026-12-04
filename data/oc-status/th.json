@@ -14,7 +14,16 @@
         "innovation_link": "https://actai.co/"
       }
     ],
-    "publishers": [],
+    "publishers": [
+      {
+        "publisher": "Thailand: Bangkok Metropolitan Administration",
+        "publisher_link": "https://opencontract.bangkok.go.th/ocds.html",
+        "ocds_historic_data": true,
+        "ocds_ongoing_data": true,
+        "ocds_implementation": false,
+        "year_first_implemented": "2026"
+      }
+    ],
     "ogp_commitments": [
       {
         "ogp_commitment": "Lift impact accelerator 2023-2025, Bangkok",

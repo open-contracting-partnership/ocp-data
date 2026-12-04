@@ -14,14 +14,6 @@
     ],
     "publishers": [
       {
-        "publisher": "Scotland: Scottish Procurement and Commercial Directorate (SPCD) (United Kingdom)",
-        "publisher_link": "https://www.publiccontractsscotland.gov.uk/NoticeDownload/Download.aspx",
-        "ocds_historic_data": true,
-        "ocds_ongoing_data": true,
-        "ocds_implementation": false,
-        "year_first_implemented": "2018"
-      },
-      {
         "publisher": "United Kingdom: Crown Commercial Services",
         "publisher_link": "https://www.gov.uk/government/publications/open-contracting",
         "ocds_historic_data": true,
@@ -36,14 +28,6 @@
         "ocds_ongoing_data": true,
         "ocds_implementation": false,
         "year_first_implemented": "2021"
-      },
-      {
-        "publisher": "Welsh Government",
-        "publisher_link": "https://www.sell2wales.gov.wales/helpandresources/ocds/dataaccessinfo",
-        "ocds_historic_data": true,
-        "ocds_ongoing_data": true,
-        "ocds_implementation": false,
-        "year_first_implemented": "2022"
       }
     ],
     "ogp_commitments": [

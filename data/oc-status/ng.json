@@ -14,22 +14,6 @@
     ],
     "publishers": [
       {
-        "publisher": "Cross River State (Nigeria)",
-        "publisher_link": "http://ocds.dppib-crsgov.org/ReleasePackageViewModel_ListView/",
-        "ocds_historic_data": true,
-        "ocds_ongoing_data": false,
-        "ocds_implementation": false,
-        "year_first_implemented": "2021"
-      },
-      {
-        "publisher": "Ebonyi State (Nigeria)",
-        "publisher_link": "https://ebonyieprocure.eb.gov.ng/ocds_report.php",
-        "ocds_historic_data": true,
-        "ocds_ongoing_data": true,
-        "ocds_implementation": false,
-        "year_first_implemented": "2021"
-      },
-      {
         "publisher": "Ekiti State (PPDC portal) (Nigeria)",
         "publisher_link": "https://ocdsportal.azurewebsites.net/Home/Procurements",
         "ocds_historic_data": true,
@@ -54,20 +38,12 @@
         "year_first_implemented": "2022"
       },
       {
-        "publisher": "Oyo State (Nigeria)",
-        "publisher_link": "https://ocdsoyo.oyostate.gov.ng/projects.php",
+        "publisher": "Taraba State: Bureau of Public Procurement (Nigeria)",
+        "publisher_link": "https://procurement.tarabastate.gov.ng/portal ",
         "ocds_historic_data": true,
         "ocds_ongoing_data": true,
         "ocds_implementation": false,
-        "year_first_implemented": "2021"
-      },
-      {
-        "publisher": "Plateau State: Bureau of Public Procurement (Nigeria)",
-        "publisher_link": "https://plateaustatebpp.com/ocds",
-        "ocds_historic_data": true,
-        "ocds_ongoing_data": true,
-        "ocds_implementation": false,
-        "year_first_implemented": "2022"
+        "year_first_implemented": null
       }
     ],
     "ogp_commitments": [
