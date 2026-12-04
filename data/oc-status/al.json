@@ -18,16 +18,14 @@
         "publisher_link": "https://kpp.al/en",
         "ocds_historic_data": true,
         "ocds_ongoing_data": true,
-        "ocds_implementation": false,
-        "year_first_implemented": null
+        "ocds_implementation": false
       },
       {
         "publisher": "Albania: Public Procurement Commission (Historical)",
         "publisher_link": "https://kpp.al/en/HistorikVendimesh?objektProkurimi=&viti=&vitiId=&muaji=&muajiId=",
         "ocds_historic_data": true,
         "ocds_ongoing_data": true,
-        "ocds_implementation": false,
-        "year_first_implemented": null
+        "ocds_implementation": false
       }
     ],
     "ogp_commitments": [
@@ -40,6 +38,10 @@
       {
         "story_title": "How Albania’s e-complaints system reduces red tape for government suppliers",
         "story_url": "https://www.open-contracting.org/2022/11/22/how-albanias-e-complaints-system-reduces-red-tape-for-government-suppliers/"
+      },
+      {
+        "story_title": "Using open data to boost business opportunities for women in Albania",
+        "story_url": "https://medium.com/@opencontracting/using-open-data-to-boost-business-opportunities-for-women-in-albania-473296de4f27"
       }
     ]
   }
