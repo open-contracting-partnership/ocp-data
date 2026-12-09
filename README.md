@@ -1,6 +1,6 @@
 # OCP Data
 
-[![Deploy](https://github.com/open-contracting-partnership/ocp-data/actions/workflows/deploy.yml/badge.svg?branch=master)](https://github.com/open-contracting-partnership/ocp-data/actions/workflows/deploy.yml)
+[![Deploy](https://github.com/open-contracting-partnership/ocp-data/actions/workflows/deploy.yml/badge.svg?branch=main)](https://github.com/open-contracting-partnership/ocp-data/actions/workflows/deploy.yml)
 
 ## Maintenance
 
@@ -9,7 +9,7 @@ update the OCDS publishers list for all countries.
 
 ## Serving the data
 
-The final JSON data is served statically from the `publish` branch. When accepting an edit and merging a pull request to `master`, the `deploy.yml` workflow runs a script that processes the data and optimizes it for use in other applications. This includes the map on the [Open Contracting website](http://open-contracting.org).
+The final JSON data is served statically from the `publish` branch. When accepting an edit and merging a pull request to `main`, the `deploy.yml` workflow runs a script that processes the data and optimizes it for use in other applications. This includes the map on the [Open Contracting website](http://open-contracting.org).
 
 ## TopoJSON
 
