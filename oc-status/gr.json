@@ -1,0 +1,21 @@
+{
+  "iso": "gr",
+  "name": "Greece",
+  "full_name": "Greece – Hellenic Republic",
+  "meta": {},
+  "results": {
+    "innovations": [],
+    "publishers": [
+      {
+        "publisher": "Diavgis (Greece)",
+        "publisher_link": "https://diavgis.gr/",
+        "ocds_historic_data": true,
+        "ocds_ongoing_data": true,
+        "ocds_implementation": false,
+        "year_first_implemented": "2026"
+      }
+    ],
+    "ogp_commitments": [],
+    "disclosure_oil_mining": "some"
+  }
+}
